@@ -1,4 +1,4 @@
-# 15 Grok Bot templates for an online store
+# 14 Grok Bot templates for an online store
 
 Public templates by different authors. All links worked on December 22, 2026. The tests are how I'd check each bot before relying on it. Start read-only.
 
